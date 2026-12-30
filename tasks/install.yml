@@ -93,6 +93,7 @@
     path: "{{ item.name }}"
     marker: "{{ item.marker | default('### ANSIBLE BLOCK {mark}') }}"
     insertafter: "{{ item.after }}"
+    create: true
     block: |
       {{ item.content }}
     mode: "{{ item.mode | default(omit) }}"
